@@ -8,15 +8,6 @@ Requires Apple silicon and macOS 14 or later.
 
 ---
 
-## Wiki contents
-
-| Page | What it covers |
-|---|---|
-| **[Support](Support)** | Requirements, getting help, and answers to common questions |
-| **[Privacy Policy](Privacy-Policy)** | What AppleTree stores, what leaves your Mac, and how to delete it |
-
----
-
 ## Privacy, in one paragraph
 
 AppleTree has no accounts, no analytics, no crash reporting, no tracking and no servers of its own. Scanning, drawing the map, browsing folders and moving things to the Trash are all local and never touch the network.
